@@ -103,4 +103,4 @@ The entire experience is self-contained so a venue never depends on the network:
 
 ## License
 
-Released under the **MIT License**.
+Released under the [MIT License](LICENSE).
