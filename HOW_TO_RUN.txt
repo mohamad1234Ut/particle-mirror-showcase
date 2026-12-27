@@ -1,0 +1,62 @@
+========================================================
+  PARTICLE MIRROR  --  HOW TO RUN
+========================================================
+
+WHAT IT IS
+  A full-screen live "hologram mirror" projection: your webcam image is
+  segmented in real time and drawn as a translucent cobalt-blue hologram
+  silhouette, framed by huge wavy stardust orbital loops on pure black.
+  Runs 100% offline (the MediaPipe model + WASM are bundled in the repo).
+
+--------------------------------------------------------
+RUNNING IT LATER (the easy way)
+--------------------------------------------------------
+  Just double-click:   launch-showcase.bat
+
+  That script will:
+    1) build the production bundle,
+    2) start the local preview server on http://localhost:4173,
+    3) open it in Chrome (app / fullscreen mode).
+  Close the "Particle Mirror Server" window to stop.
+
+--------------------------------------------------------
+RUNNING IT ON A NEW PC (first time, from a clean clone)
+--------------------------------------------------------
+  1) Install Node.js (LTS): https://nodejs.org
+  2) Open a terminal in this folder and run:
+         npm install
+     (This also copies the MediaPipe WASM files into public/wasm.)
+  3) Start it:
+         npm run preview            (uses the pre-built dist/ folder)
+       -- or, for development with hot reload:
+         npm run dev
+  4) Open the printed URL (http://localhost:4173 for preview,
+     http://localhost:5173 for dev) and allow camera access.
+
+  Optional full rebuild:   npm run build
+
+  TIP: A pre-built dist/ is already included in the repo, so on a fresh
+  clone you can even just run `npm run preview` after `npm install`.
+
+--------------------------------------------------------
+KEYBOARD SHORTCUTS
+--------------------------------------------------------
+  F  ...  Toggle Fullscreen
+  M  ...  Toggle Mirror (horizontal flip)
+  H  ...  Toggle the hidden settings drawer
+          (Ring Speed, Silhouette Glow, Ring Size, Camera selector)
+
+  --- extras ---
+  P  ...  Toggle the FPS / diagnostics overlay
+  C  ...  Copy full technical diagnostics to the clipboard
+
+  The mouse cursor auto-hides after 2 seconds of stillness (and stays
+  hidden while in fullscreen).
+
+--------------------------------------------------------
+STANDING POSITION TIP
+--------------------------------------------------------
+  Stand roughly 1.5 - 2 meters back from the camera for the best framing
+  (head-to-toe silhouette nicely centered inside the orbital loops).
+
+========================================================

@@ -1,0 +1,31 @@
+# ---- Dependencies (re-installed via `npm install`) ----
+node_modules/
+
+# ---- Logs ----
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ---- OS / editor cruft ----
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.local
+
+# ---- Local run artifacts (not needed for archiving) ----
+.chrome-showcase/
+
+# NOTE: The production build in dist/ IS tracked on purpose so the app is
+# 100% offline-ready straight from a clone (no build step required).
+# Likewise public/models/ and public/wasm/ (the MediaPipe assets) are tracked.
